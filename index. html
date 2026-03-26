@@ -1,0 +1,68 @@
+<!DOCTYPE html><html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FARCEG AGRO - Beurre de Karité</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5e6cc;
+            text-align: center;
+        }
+        header {
+            background: linear-gradient(90deg, #8b5e3c, #d4a373);
+            color: white;
+            padding: 30px;
+        }
+        h1 { margin: 0; font-size: 32px; }
+        section {
+            padding: 20px;
+        }
+        .card {
+            background: white;
+            margin: 15px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        button {
+            padding: 15px 25px;
+            font-size: 16px;
+            background: green;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        footer {
+            background: #8b5e3c;
+            color: white;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body><header>
+    <h1>FARCEG AGRO</h1>
+    <p>Beurre de karité 100% naturel du Burkina Faso</p>
+</header><section class="card">
+    <h2>🌿 Notre Produit</h2>
+    <p>Un beurre de karité pur, naturel et fabriqué localement avec soin. Idéal pour la peau, les cheveux et l’alimentation.</p>
+</section><section class="card">
+    <h2>✨ Bienfaits</h2>
+    <p>✔ Hydrate et protège la peau<br>
+       ✔ Nourrit et répare les cheveux<br>
+       ✔ Protège contre le soleil et le vent</p>
+</section><section class="card">
+    <h2>🛒 Commander</h2>
+    <p><strong>Prix :</strong> 2000 FCFA</p>
+    <p><strong>WhatsApp :</strong> 0022644716558</p>
+    <br>
+    <button onclick="window.location.href='https://wa.me/22644716558'">
+        Commander maintenant
+    </button>
+</section><footer>
+    <p>Coach Cédric | FARCEG AGRO</p>
+</footer></body>
+</html>
